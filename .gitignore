@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+*.pyc
+uploads/
+train/
+valid/
+trained_plant_disease_model.keras
